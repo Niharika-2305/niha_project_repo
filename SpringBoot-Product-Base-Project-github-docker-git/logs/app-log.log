@@ -90,3 +90,8 @@ Caused by: java.net.ConnectException: Connection refused: no further information
 2026-01-21 11:52:02 WARN  [http-nio-9292-exec-4] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico.]
 2026-01-21 12:18:28 WARN  [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=56s713ms340µs700ns).
 2026-01-21 12:22:26 WARN  [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=57s690ms54µs200ns).
+2026-01-21 13:02:19 INFO  [RMI TCP Connection(81)-127.0.0.1] o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2026-01-21 13:02:19 INFO  [RMI TCP Connection(81)-127.0.0.1] o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-9292"]
+2026-01-21 13:02:19 INFO  [RMI TCP Connection(81)-127.0.0.1] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-21 13:02:19 INFO  [RMI TCP Connection(81)-127.0.0.1] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-21 13:02:19 INFO  [RMI TCP Connection(81)-127.0.0.1] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
